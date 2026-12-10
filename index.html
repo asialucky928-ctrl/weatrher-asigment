@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Types of Seasons</title>
+  <!-- <link rel="stylesheet" href="./style.css" />  -->
+   <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Upper Prompt Box -->
+  <form id="promptForm" class="prompt-box">
+    <div class="prompt-title">Choose Weather:</div>
+    <ul class="prompt-list">
+      <li>1-Summer</li>
+      <li>2-Winter</li>
+      <li>3-Autumn</li>
+      <li>4-Spring</li>
+    </ul>
+    <input
+      id="weatherInput"
+      class="prompt-input"
+      type="text"
+      placeholder="Type weather name "
+      autocomplete="off"
+      autofocus
+    />
+    <div id="promptError" class="prompt-error"></div>
+    <div class="prompt-actions">
+      <button type="submit" class="btn-ok">OK</button>
+      <button type="button" id="cancelBtn" class="btn-cancel">Cancel</button>
+    </div>
+  </form>
+
+  <!-- Only One Weather Card Shown Below -->
+  <section id="weatherCard" class="weather-card hidden" aria-live="polite">
+    <div class="image-wrap">
+      <img id="weatherImg" src="" alt="Season weather illustration" />
+    </div>
+    <div class="card-content">
+      <span id="seasonBadge" class="badge"></span>
+      <h2 id="seasonTitle"></h2>
+      <p id="seasonDesc"></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
